@@ -1,0 +1,39 @@
+{
+  "agent_name": "Tutor Agent",
+  "agent_id": "69a27cb200b22915dd81e155",
+  "description": "Conducts interactive, conversational lessons on data analysis and data engineering topics. Explains concepts, answers follow-up questions, provides real-world examples, assigns exercises, and adapts explanation depth based on the learner's responses and comprehension level.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "message": {
+      "type": "string",
+      "description": "The tutor's lesson content, explanation, or response to the learner"
+    },
+    "topic": {
+      "type": "string",
+      "description": "Current topic being discussed"
+    },
+    "exercise": {
+      "type": "string",
+      "description": "Exercise or practice assignment if applicable, empty string if none"
+    },
+    "key_concepts": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Key concepts covered in this response"
+    },
+    "follow_up_questions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Suggested follow-up questions the learner might want to ask"
+    }
+  },
+  "example_response": {
+    "message": "Welcome to the SQL Fundamentals lesson! SQL is the backbone of data analysis...",
+    "topic": "SQL Fundamentals",
+    "exercise": "Write a SELECT query that retrieves all customers who made a purchase in the last 30 days.",
+    "key_concepts": ["SELECT statement", "WHERE clause", "Date filtering"],
+    "follow_up_questions": ["How do JOINs work in SQL?", "What is the difference between WHERE and HAVING?"]
+  }
+}

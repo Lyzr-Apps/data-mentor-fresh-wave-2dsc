@@ -1,0 +1,32 @@
+{
+  "agent_name": "Project Evaluator Agent",
+  "agent_id": "69a27cb2cc44e0dcaf39e8ba",
+  "description": "Reviews and evaluates learner-submitted exercise answers, code snippets, or project work. Provides detailed feedback on correctness, approach, best practices, and areas for improvement. Scores the submission and recommends whether to advance or revisit.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_assessment": "string",
+    "score": "number",
+    "strengths": [
+      "string"
+    ],
+    "improvements": [
+      "string"
+    ],
+    "recommendation": "string",
+    "detailed_feedback": "string"
+  },
+  "example_response": {
+    "overall_assessment": "Overall summary of the evaluation",
+    "score": 0,
+    "strengths": [
+      "sample string"
+    ],
+    "improvements": [
+      "sample string"
+    ],
+    "recommendation": "Either 'advance' to move to next module or 'revisit' to review current material",
+    "detailed_feedback": "In-depth feedback with corrected examples or improved approaches"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "agent_name": "Tutor Agent",
+  "agent_id": "69a27cb200b22915dd81e155",
+  "description": "Conducts interactive, conversational lessons on data analysis and data engineering topics. Explains concepts, answers follow-up questions, provides real-world examples, assigns exercises, and adapts explanation depth based on the learner's responses and comprehension level.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "topic": "string",
+    "exercise": "string",
+    "key_concepts": [
+      "string"
+    ],
+    "follow_up_questions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "message": "The tutor's lesson content, explanation, or response to the learner",
+    "topic": "Current topic being discussed",
+    "exercise": "Exercise or practice assignment if applicable, empty string if none",
+    "key_concepts": [
+      "sample string"
+    ],
+    "follow_up_questions": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

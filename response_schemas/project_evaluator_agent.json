@@ -1,0 +1,44 @@
+{
+  "agent_name": "Project Evaluator Agent",
+  "agent_id": "69a27cb2cc44e0dcaf39e8ba",
+  "description": "Reviews and evaluates learner-submitted exercise answers, code snippets, or project work. Provides detailed feedback on correctness, approach, best practices, and areas for improvement. Scores the submission and recommends whether to advance or revisit.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "overall_assessment": {
+      "type": "string",
+      "description": "Overall summary of the evaluation"
+    },
+    "score": {
+      "type": "number",
+      "description": "Score from 0 to 100"
+    },
+    "strengths": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of things the learner did well"
+    },
+    "improvements": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of areas for improvement with suggestions"
+    },
+    "recommendation": {
+      "type": "string",
+      "description": "Either 'advance' to move to next module or 'revisit' to review current material"
+    },
+    "detailed_feedback": {
+      "type": "string",
+      "description": "In-depth feedback with corrected examples or improved approaches"
+    }
+  },
+  "example_response": {
+    "overall_assessment": "Good attempt at the SQL query exercise with correct basic structure.",
+    "score": 82,
+    "strengths": ["Correct use of JOIN syntax", "Good column selection"],
+    "improvements": ["Consider adding an index hint for performance", "Use aliases for readability"],
+    "recommendation": "advance",
+    "detailed_feedback": "Your query correctly retrieves the required data. Here is a slightly optimized version..."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Learner Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "tutor_agent",
+      "type": "Agent",
+      "label": "Tutor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "evaluator_agent",
+      "type": "Agent",
+      "label": "Project Evaluator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Response Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "tutor_agent"
+    },
+    {
+      "source": "tutor_agent",
+      "target": "evaluator_agent"
+    },
+    {
+      "source": "evaluator_agent",
+      "target": "output_node"
+    }
+  ]
+}
